@@ -8,9 +8,25 @@
   [metrics](./Metrics.csv), [full audit](./audit.json)
 
 This is a source-code audit, not an authenticated browser/manual audit or a
-release/security/WCAG certification. Browser and manual checks remain unassessed.
+release/security/WCAG certification. Browser and manual checks remain unassessed
+in the original dashboard snapshot; the supplementary workbook import below is
+maintained separately.
 The plaintext dashboard contains a static snapshot of all findings and needs no
 network connection to render. JavaScript only enables search and filtering.
+
+## Supplementary manual checklist
+
+[Manual_Checklist.csv](./Manual_Checklist.csv) was imported on 2026-12-09 from
+the `TCCC_UI_AUDIT_COPY` worksheet in `TCCC_UI_AUDIT_COPY (1).xlsx`.
+It preserves all 143 checklist rows, the original 11 columns and every cell
+value, including qualified Yes/No/N/A answers, comments and evidence.
+
+The supplied worksheet labels every row as `Code Audit`. Those labels are
+preserved despite the manual-checklist filename. Some retained comments describe
+the earlier source assessment and contradict the revised implementation answers;
+the import does not reconcile or reinterpret them. The original code checklist,
+dashboard, JSON and metrics remain unchanged. This supplemental CSV is not
+included in their counts or scores.
 
 The checklist preserves the standard 11 columns. `Yes` means a source-level
 pass; `No` means a verified source failure. Empty implementation cells are
